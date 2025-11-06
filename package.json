@@ -1,0 +1,13 @@
+{
+  "name": "webstorm-test",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@glint/ember-tsc": "^1.0.7",
+    "@glint/tsserver-plugin": "^2.0.7",
+    "typescript": "^5.9.3"
+  }
+}

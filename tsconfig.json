@@ -1,0 +1,10 @@
+{
+  "include": ["**/*"],
+  "compilerOptions": {
+    "allowJs": true,
+    "noEmit": true,
+    "plugins": [{
+      "name": "@glint/tsserver-plugin"
+    }],
+  }
+}
